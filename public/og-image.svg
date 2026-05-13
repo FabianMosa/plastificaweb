@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="30%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="2" dy="4" stdDeviation="8" flood-color="#92400e" flood-opacity="0.15"/>
+    </filter>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="white" stop-opacity="0.4"/>
+      <stop offset="40%" stop-color="white" stop-opacity="0"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="1200" height="630" fill="url(#ogBg)"/>
+
+  <!-- Círculos decorativos de fondo -->
+  <circle cx="150" cy="150" r="250" fill="#FCD34D" opacity="0.08"/>
+  <circle cx="1050" cy="480" r="300" fill="#FBBF24" opacity="0.06"/>
+  <circle cx="600" cy="315" r="400" fill="#FDE68A" opacity="0.05"/>
+
+  <!-- Documento plastificado (ilustración decorativa) -->
+  <g filter="url(#shadow)" transform="translate(80, 155)">
+    <rect width="160" height="210" rx="10" fill="white" stroke="#D97706" stroke-width="2" opacity="0.2"/>
+    <rect x="8" y="8" width="144" height="194" rx="6" fill="white"/>
+    <!-- Líneas de texto simuladas -->
+    <rect x="20" y="25" width="80" height="8" rx="3" fill="#D97706" opacity="0.4"/>
+    <rect x="20" y="42" width="100" height="6" rx="2" fill="#92400E" opacity="0.25"/>
+    <rect x="20" y="58" width="90" height="6" rx="2" fill="#92400E" opacity="0.25"/>
+    <rect x="20" y="74" width="110" height="6" rx="2" fill="#92400E" opacity="0.25"/>
+    <!-- Foto placeholder -->
+    <rect x="20" y="100" width="120" height="70" rx="4" fill="#FCD34D" opacity="0.2"/>
+    <circle cx="80" cy="120" r="15" fill="#D97706" opacity="0.15"/>
+    <rect x="40" y="148" width="80" height="8" rx="3" fill="#D97706" opacity="0.15"/>
+    <!-- Brillo laminado -->
+    <rect width="160" height="210" rx="10" fill="url(#gloss)" opacity="0.5"/>
+  </g>
+
+  <!-- Segundo documento -->
+  <g filter="url(#shadow)" transform="translate(940, 125) rotate(8)">
+    <rect width="140" height="190" rx="10" fill="white" stroke="#D97706" stroke-width="2" opacity="0.15"/>
+    <rect x="8" y="8" width="124" height="174" rx="6" fill="white"/>
+    <rect x="16" y="22" width="60" height="7" rx="2" fill="#D97706" opacity="0.3"/>
+    <rect x="16" y="38" width="90" height="5" rx="2" fill="#92400E" opacity="0.2"/>
+    <rect x="16" y="50" width="80" height="5" rx="2" fill="#92400E" opacity="0.2"/>
+    <rect x="16" y="80" width="100" height="60" rx="4" fill="#FCD34D" opacity="0.15"/>
+    <!-- Brillo -->
+    <rect width="140" height="190" rx="10" fill="url(#gloss)" opacity="0.5"/>
+  </g>
+
+  <!-- Contenido principal -->
+  <g transform="translate(340, 170)">
+    <!-- Badge -->
+    <rect x="0" y="0" width="110" height="28" rx="14" fill="url(#badgeGrad)"/>
+    <text x="55" y="19" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="white">TERMOLAMINADO</text>
+
+    <!-- Título -->
+    <text x="0" y="95" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="800" fill="#1F2937">
+      Plastifica lo
+    </text>
+    <text x="0" y="155" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="800" fill="#D97706">
+      importante
+    </text>
+
+    <!-- Descripción -->
+    <text x="0" y="200" font-family="Inter, Arial, sans-serif" font-size="20" fill="#374151" opacity="0.8">
+      Protegemos tus documentos hasta tamaño oficio.
+    </text>
+    <text x="0" y="230" font-family="Inter, Arial, sans-serif" font-size="18" fill="#6B7280">
+      Servicio familiar · Escríbenos por WhatsApp
+    </text>
+  </g>
+
+  <!-- Esquina inferior derecha: sello decorativo -->
+  <g transform="translate(1010, 510)" opacity="0.08">
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#D97706" stroke-width="2"/>
+    <circle cx="0" cy="0" r="30" fill="none" stroke="#D97706" stroke-width="1"/>
+    <text x="0" y="3" text-anchor="middle" font-family="Arial" font-size="8" fill="#D97706" font-weight="bold">PLASTIFICA</text>
+  </g>
+</svg>

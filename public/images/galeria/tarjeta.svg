@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="3" dy="4" stdDeviation="6" flood-color="#92400e" flood-opacity="0.25"/>
+    </filter>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="white" stop-opacity="0.35"/>
+      <stop offset="35%" stop-color="white" stop-opacity="0.05"/>
+      <stop offset="70%" stop-color="white" stop-opacity="0"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#fff8ee" rx="8"/>
+
+  <!-- Tarjeta plastificada (formato apaisado como dos tarjetas) -->
+  <g filter="url(#shadow)" transform="translate(50, 180)">
+    <rect x="0" y="0" width="700" height="240" rx="16" fill="white" stroke="#d97706" stroke-width="1.5" opacity="0.25"/>
+    <rect x="4" y="4" width="692" height="232" rx="14" fill="url(#cardBg)"/>
+
+    <!-- Franja lateral decorativa -->
+    <rect x="4" y="4" width="12" height="232" rx="6" fill="#d97706" opacity="0.3"/>
+
+    <!-- Logo placeholder -->
+    <g transform="translate(50, 45)">
+      <circle cx="25" cy="25" r="25" fill="#d97706" opacity="0.2"/>
+      <text x="25" y="31" text-anchor="middle" font-size="16" fill="#d97706" font-weight="bold" opacity="0.5">P</text>
+    </g>
+
+    <!-- Nombre de la persona -->
+    <rect x="100" y="40" width="220" height="16" rx="5" fill="#78350f" opacity="0.85"/>
+    <rect x="100" y="65" width="160" height="10" rx="3" fill="#92400e" opacity="0.45"/>
+
+    <!-- Título / cargo -->
+    <rect x="100" y="90" width="180" height="10" rx="3" fill="#d97706" opacity="0.5"/>
+
+    <!-- Línea divisoria -->
+    <line x1="380" y1="30" x2="380" y2="210" stroke="#d97706" stroke-width="1" opacity="0.15"/>
+
+    <!-- Contacto: teléfono -->
+    <g transform="translate(410, 45)" opacity="0.55">
+      <rect x="0" y="0" width="14" height="14" rx="2" fill="#d97706"/>
+      <rect x="24" y="2" width="140" height="10" rx="3" fill="#92400e"/>
+    </g>
+
+    <!-- Email -->
+    <g transform="translate(410, 80)" opacity="0.55">
+      <rect x="0" y="0" width="14" height="10" rx="2" fill="#d97706"/>
+      <rect x="24" y="1" width="160" height="10" rx="3" fill="#92400e"/>
+    </g>
+
+    <!-- Web -->
+    <g transform="translate(410, 115)" opacity="0.55">
+      <rect x="0" y="0" width="14" height="14" rx="2" fill="#d97706"/>
+      <rect x="24" y="2" width="130" height="10" rx="3" fill="#92400e"/>
+    </g>
+
+    <!-- Dirección -->
+    <g transform="translate(410, 150)" opacity="0.45">
+      <rect x="0" y="0" width="14" height="14" rx="2" fill="#d97706"/>
+      <rect x="24" y="2" width="200" height="10" rx="3" fill="#92400e"/>
+      <rect x="24" y="18" width="160" height="10" rx="3" fill="#92400e"/>
+    </g>
+
+    <!-- Brillo -->
+    <rect x="4" y="4" width="692" height="232" rx="14" fill="url(#gloss)" pointer-events="none"/>
+  </g>
+</svg>
