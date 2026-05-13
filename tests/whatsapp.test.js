@@ -1,14 +1,24 @@
-import { describe, it, expect } from "vitest";
+import { describe, it, expect, beforeEach } from "vitest";
+import { site_config } from "@/lib/site_config";
 import { build_inquiry_url } from "@/lib/whatsapp";
 
 describe("build_inquiry_url", () => {
+  beforeEach(() => {
+    site_config.telefono_whatsapp = "+56954123907";
+  });
+
   it("retorna null si el teléfono es placeholder", () => {
+    site_config.telefono_whatsapp = "__PENDIENTE_R1__";
     const url = build_inquiry_url({ nombre: "Juan", item: "cédula" });
     expect(url).toBeNull();
   });
 
-  it("retorna URL con datos del formulario cuando hay teléfono válido", async () => {
-    const { site_config } = await import("@/lib/site_config");
+  it("retorna null si el teléfono tiene menos de 8 dígitos", () => {
+    site_config.telefono_whatsapp = "123";
+    expect(build_inquiry_url({ nombre: "Juan", item: "cédula" })).toBeNull();
+  });
+
+  it("retorna URL con datos del formulario cuando hay teléfono válido", () => {
     site_config.telefono_whatsapp = "56912345678";
 
     const url = build_inquiry_url({
@@ -26,8 +36,7 @@ describe("build_inquiry_url", () => {
     expect(decoded).toContain("mañana");
   });
 
-  it("omite campos vacíos en el mensaje", async () => {
-    const { site_config } = await import("@/lib/site_config");
+  it("omite campos vacíos en el mensaje", () => {
     site_config.telefono_whatsapp = "56912345678";
 
     const url = build_inquiry_url({
